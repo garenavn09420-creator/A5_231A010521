@@ -1,0 +1,4 @@
+<resources>
+    <style name="Base.Theme.A5_231A010521" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.A5_231A010521" parent="Base.Theme.A5_231A010521" />
+</resources>
