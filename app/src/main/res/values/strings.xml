@@ -27,4 +27,8 @@
     <string name="share_subject">Thông tin liên hệ</string>
     <string name="share_text">Liên hệ: %1$s - %2$s</string>
     <string name="share_title">Chia sẻ qua</string>
+    <string name="contact_list_title">Danh sách liên hệ đã truyền (%1$d liên hệ):</string>
+    <string name="contact_list_empty">Chưa có danh sách liên hệ nào được truyền</string>
+    <string name="received_shared">Đã nhận văn bản chia sẻ (NC4): %1$s</string>
+    <string name="toast_received_shared">Đã nhận dữ liệu chia sẻ từ ứng dụng khác</string>
 </resources>
